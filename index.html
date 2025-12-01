@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dad's Kitchen</title>
+    <link rel="stylesheet" href="Assets/css/style.css">
+</head>
+
+<body>
+
+    <header class="center">
+        <h1>🍳 Dad's Kitchen</h1>
+        <p class="tag">Made with love, chaos, and extra snacks</p>
+    </header>
+
+    <nav class="center sticky">
+        <a href="#breakfast">Breakfast</a>
+        <a href="#lunch">Lunch</a>
+        <a href="#dinner">Dinner</a>
+        <a href="#alacarte">À la Carte</a>
+        <a href="coffee.html">Coffee</a>
+        <a href="drinks.html">Drinks</a>
+        <a href="desserts.html">Desserts</a>
+        <a href="boozy.html">Boozy</a>
+    </nav>
+
+    <main class="center">
+
+        <section id="special" class="chalk-card">
+            <h2>✨ Today’s Special</h2>
+            <div class="special-box">
+                Leftover Surprise 🔥
+            </div>
+        </section>
+
+        <section id="breakfast" class="chalk-card">
+            <h2>🥞 Breakfast</h2>
+            <ul>
+                <li>Pancakes</li>
+                <li>Eggs & Bacon</li>
+                <li>Fruit Bowl</li>
+                <li>Smoothies</li>
+                <li>Crepes</li>
+                <li>Waffles</li>
+                <li>Omelets</li>
+            </ul>
+        </section>
+
+        <section id="lunch" class="chalk-card">
+            <h2>🍕 Lunch</h2>
+            <ul>
+                <li>PB&J</li>
+                <li>Mini Pizzas</li>
+                <li>Chicken Quesadilla</li>
+                <li>Ramen</li>
+                <li>Cup of Soup</li>
+            </ul>
+        </section>
+
+        <section id="dinner" class="chalk-card">
+            <h2>🍽️ Dinner</h2>
+            <ul>
+                <li>Pulled Pork</li>
+                <li>Ramen</li>
+                <li>Cup of Soup</li>
+                <li>Soup of the Day</li>
+                <li>Grilled Cheese</li>
+                <li>Leftover Surprise</li>
+            </ul>
+        </section>
+
+        <section id="alacarte" class="chalk-card">
+            <h2>🧀 À la Carte</h2>
+            <ul>
+                <li>PB&J</li>
+                <li>Bagel</li>
+                <li>Cereal</li>
+                <li>Cheese Plate (assorted)</li>
+                <li>Ramen</li>
+                <li>Soup (Cup or Can)</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Image modal -->
+    <div id="imgModal" class="modal" onclick="closeModal()">
+        <img id="modalImg">
+    </div>
+
+    <script>
+        function enlarge(src) {
+            document.getElementById("modalImg").src = src;
+            document.getElementById("imgModal").style.display = "flex";
+        }
+        function closeModal() {
+            document.getElementById("imgModal").style.display = "none";
+        }
+    </script>
+
+</body>
+</html>
