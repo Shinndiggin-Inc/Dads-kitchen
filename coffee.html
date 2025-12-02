@@ -1,11 +1,91 @@
 <!DOCTYPE html>
 <html lang="en">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Coffee – Dad's Kitchen</title>
-    <link rel="stylesheet" href="Assets/css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="Assets/css/style.css" />
 </head>
+
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="logo">
+                <span class="logo-mark">DK</span>
+                <span class="logo-text">Dad's Kitchen</span>
+            </div>
+            <nav class="main-nav">
+                <a href="index.html#hero">Home</a>
+                <a href="index.html#menu">Menu</a>
+                <a href="index.html#special">Today’s Special</a>
+                <a href="index.html#kids">For the Kids</a>
+                <a href="coffee.html">Coffee</a>
+                <a href="drinks.html">Drinks</a>
+                <a href="desserts.html">Desserts</a>
+                <a href="boozy.html">Boozy</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero">
+            <div class="container hero-inner">
+                <p class="eyebrow">Dad’s Kitchen</p>
+                <h1>Coffee Menu</h1>
+                <p class="hero-subtitle">
+                    A warm hug in a mug. Classic coffees, kid-safe versions, and Dad fuel.
+                </p>
+            </div>
+        </section>
+
+        <!-- CONTENT SECTION -->
+        <section class="section section-menu">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Available Drinks</h2>
+                    <p>Choose your brew.</p>
+                </div>
+
+                <div class="menu-grid">
+                    <article class="menu-card">
+                        <h3>Coffee Options</h3>
+                        <ul>
+                            <li>Drip Coffee</li>
+                            <li>Cold Brew</li>
+                            <li>Latte</li>
+                            <li>Mocha</li>
+                            <li>Vanilla Latte</li>
+                            <li>Caramel Macchiato</li>
+                            <li>Hot Chocolate (kid-friendly)</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© <span id="year"></span> Dad’s Kitchen. Built with love, snacks, and GitHub Pages.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
+
 <body>
 
 <header>

@@ -1,103 +1,198 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Dad's Kitchen</title>
-    <link rel="stylesheet" href="Assets/css/style.css">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="Assets/css/style.css" />
 </head>
 
 <body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="logo">
+                <span class="logo-mark">DK</span>
+                <span class="logo-text">Dad's Kitchen</span>
+            </div>
 
-    <header class="center">
-        <h1>🍳 Dad's Kitchen</h1>
-        <p class="tag">Made with love, chaos, and extra snacks</p>
+            <nav class="main-nav">
+                <a href="#hero">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#special">Today’s Special</a>
+                <a href="#kids">For the Kids</a>
+                <a href="coffee.html">Coffee</a>
+                <a href="drinks.html">Drinks</a>
+                <a href="desserts.html">Desserts</a>
+                <a href="boozy.html">Boozy</a>
+            </nav>
+        </div>
     </header>
 
-    <nav class="center sticky">
-        <a href="#breakfast">Breakfast</a>
-        <a href="#lunch">Lunch</a>
-        <a href="#dinner">Dinner</a>
-        <a href="#alacarte">À la Carte</a>
-        <a href="coffee.html">Coffee</a>
-        <a href="drinks.html">Drinks</a>
-        <a href="desserts.html">Desserts</a>
-        <a href="boozy.html">Boozy</a>
-    </nav>
+    <main>
+        <!-- HERO SECTION -->
+        <section id="hero" class="hero">
+            <div class="container hero-inner">
+                <p class="eyebrow">Welcome to Dad’s Kitchen</p>
 
-    <main class="center">
+                <h1>
+                    Homemade chaos, cozy food,<br />
+                    happy kids.
+                </h1>
 
-        <section id="special" class="chalk-card">
-            <h2>✨ Today’s Special</h2>
-            <div class="special-box">
-                Leftover Surprise 🔥
+                <p class="hero-subtitle">
+                    A little diner-style menu for the family — built by Dad, tested by tiny humans.
+                    Breakfast, lunch, dinner, and all-day snacks in one place.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#menu" class="btn btn-primary">View Today’s Menu</a>
+                    <a href="#special" class="btn btn-ghost">See Today’s Special</a>
+                </div>
             </div>
         </section>
 
-        <section id="breakfast" class="chalk-card">
-            <h2>🥞 Breakfast</h2>
-            <ul>
-                <li>Pancakes</li>
-                <li>Eggs & Bacon</li>
-                <li>Fruit Bowl</li>
-                <li>Smoothies</li>
-                <li>Crepes</li>
-                <li>Waffles</li>
-                <li>Omelets</li>
-            </ul>
+        <!-- INTRO SECTION -->
+        <section class="section section-intro">
+            <div class="container section-inner">
+                <div class="section-text">
+                    <h2>It’s a hungry world.</h2>
+                    <p>
+                        Between school, games, and general kid-level chaos, meals need to be
+                        <strong>fast</strong>, <strong>fun</strong>, and <strong>easy to choose</strong>.
+                    </p>
+                    <p>
+                        Dad’s Kitchen keeps the choices simple: a few go-to favorites for each meal,
+                        plus an à la carte list for last-minute cravings.
+                    </p>
+                </div>
+            </div>
         </section>
 
-        <section id="lunch" class="chalk-card">
-            <h2>🍕 Lunch</h2>
-            <ul>
-                <li>PB&J</li>
-                <li>Mini Pizzas</li>
-                <li>Chicken Quesadilla</li>
-                <li>Ramen</li>
-                <li>Cup of Soup</li>
-            </ul>
+        <!-- MENU GRID -->
+        <section id="menu" class="section section-menu">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Today’s Menu</h2>
+                    <p>Four simple sections. Pick a lane and let’s eat.</p>
+                </div>
+
+                <div class="menu-grid">
+
+                    <!-- Breakfast -->
+                    <article id="breakfast" class="menu-card">
+                        <h3>Breakfast</h3>
+                        <p class="menu-tagline">Start the day without the meltdown.</p>
+                        <ul>
+                            <li>Pancakes</li>
+                            <li>Eggs &amp; Bacon</li>
+                            <li>Fruit Bowl</li>
+                            <li>Smoothies</li>
+                            <li>Crepes</li>
+                            <li>Waffles</li>
+                            <li>Omelets</li>
+                        </ul>
+                    </article>
+
+                    <!-- Lunch -->
+                    <article id="lunch" class="menu-card">
+                        <h3>Lunch</h3>
+                        <p class="menu-tagline">Keeping them fueled till dinner.</p>
+                        <ul>
+                            <li>PB&amp;J</li>
+                            <li>Mini Pizzas</li>
+                            <li>Chicken Quesadilla</li>
+                            <li>Ramen</li>
+                            <li>Cup of Soup</li>
+                        </ul>
+                    </article>
+
+                    <!-- Dinner -->
+                    <article id="dinner" class="menu-card">
+                        <h3>Dinner</h3>
+                        <p class="menu-tagline">Family table, comfy food.</p>
+                        <ul>
+                            <li>Pulled Pork</li>
+                            <li>Ramen</li>
+                            <li>Cup of Soup</li>
+                            <li>Soup of the Day</li>
+                            <li>Grilled Cheese</li>
+                            <li>Leftover Surprise</li>
+                        </ul>
+                    </article>
+
+                    <!-- A La Carte -->
+                    <article id="alacarte" class="menu-card">
+                        <h3>À la Carte</h3>
+                        <p class="menu-tagline">Snacks, sides, and backup plans.</p>
+                        <ul>
+                            <li>PB&amp;J</li>
+                            <li>Bagel</li>
+                            <li>Cereal</li>
+                            <li>Cheese Plate (assorted)</li>
+                            <li>Ramen</li>
+                            <li>Cup of Soup</li>
+                            <li>Soup of the Day</li>
+                            <li>Can of Soup</li>
+                        </ul>
+                    </article>
+
+                </div>
+            </div>
         </section>
 
-        <section id="dinner" class="chalk-card">
-            <h2>🍽️ Dinner</h2>
-            <ul>
-                <li>Pulled Pork</li>
-                <li>Ramen</li>
-                <li>Cup of Soup</li>
-                <li>Soup of the Day</li>
-                <li>Grilled Cheese</li>
-                <li>Leftover Surprise</li>
-            </ul>
+        <!-- TODAY’S SPECIAL -->
+        <section id="special" class="section section-special">
+            <div class="container special-inner">
+                <div class="special-tag">Today’s Special</div>
+                <h2>Ask the Chef (Dad) What’s Cooking</h2>
+
+                <p>
+                    This spot is for the rotating favorite — maybe a new grilled cheese combo,
+                    a surprise dessert, or something totally experimental.
+                </p>
+
+                <p class="special-note">
+                    Update this text whenever you want to feature a new dish.
+                </p>
+            </div>
         </section>
 
-        <section id="alacarte" class="chalk-card">
-            <h2>🧀 À la Carte</h2>
-            <ul>
-                <li>PB&J</li>
-                <li>Bagel</li>
-                <li>Cereal</li>
-                <li>Cheese Plate (assorted)</li>
-                <li>Ramen</li>
-                <li>Soup (Cup or Can)</li>
-            </ul>
-        </section>
+        <!-- KIDS SECTION -->
+        <section id="kids" class="section section-kids">
+            <div class="container section-inner">
+                <div class="section-text">
+                    <h2>Built for kids. Approved by parents.</h2>
+                    <p>
+                        Portions, options, and ingredients are meant to be flexible. Swap fruit,
+                        change sides, or turn dinner into breakfast — Dad’s Kitchen is more of a
+                        <em>playbook</em> than a rulebook.
+                    </p>
 
+                    <p>
+                        Use this menu as a quick reference during the week, and tweak as your kids
+                        discover new favorites.
+                    </p>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <!-- Image modal -->
-    <div id="imgModal" class="modal" onclick="closeModal()">
-        <img id="modalImg">
-    </div>
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© <span id="year"></span> Dad’s Kitchen. Built with love, snacks, and GitHub Pages.</p>
+        </div>
+    </footer>
 
     <script>
-        function enlarge(src) {
-            document.getElementById("modalImg").src = src;
-            document.getElementById("imgModal").style.display = "flex";
-        }
-        function closeModal() {
-            document.getElementById("imgModal").style.display = "none";
-        }
+        document.getElementById("year").textContent = new Date().getFullYear();
     </script>
-
 </body>
 </html>
